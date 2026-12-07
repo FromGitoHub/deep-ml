@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-11T13:51:54.406Z",
+  "generated_at": "2026-12-07T12:18:04.585Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -48,6 +48,19 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-11-11T13:52:40.323Z",
       "last_pushed_at": "2026-11-11T13:52:40.323Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-07T12:18:04.539Z",
+      "last_pushed_at": "2026-12-07T12:18:04.539Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
